@@ -1,0 +1,29 @@
+# Core ML
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Diffusion & Transformers
+diffusers>=0.25.0
+transformers>=4.36.0
+accelerate>=0.25.0
+peft>=0.7.0
+
+# Image Processing
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# Dataset & Training
+datasets>=2.16.0
+huggingface-hub>=0.20.0
+
+# Web UI
+gradio>=4.0.0
+
+# Utilities
+numpy>=1.24.0
+tqdm>=4.66.0
+safetensors>=0.4.0
+
+# For memory optimization
+bitsandbytes>=0.41.0
+xformers>=0.0.23
